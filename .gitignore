@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.egg-info/
+evaladem_output/
