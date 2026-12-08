@@ -1,6 +1,6 @@
 # ADEM: To Add or Not to Add
 
-**[Project page](https://caglarmert.github.io/ADEM.html)** · **Paper** (arXiv, coming soon) ·
+**[Project page](https://caglarmert.github.io/ADEM.html)** · **[Paper (arXiv:2611.39528)](https://arxiv.org/abs/2611.39528)** ·
 **[PyPI: evaladem](https://pypi.org/project/evaladem/)**
 
 **ADEM**, the Anticipated Downstream Effect Metric, predicts whether adding a set of new images to a small, correctly
